@@ -1,0 +1,68 @@
+body { margin: 0; overflow: hidden;  }
+
+.pixelrred{
+  width:410px;
+  height: 220px;
+  margin-top:250px;
+  background-color: red;
+  position: absolute;
+}
+
+.camera-container {
+  width: 100vw;  /* Ocupa a largura total do aparelho */
+  height: 100vh; /* Ocupa a altura total do aparelho */
+  position: relative;
+  overflow: hidden;
+  background-color: #000;
+}
+
+#cenario {
+  width: 5000px; /* O mapa continua grande para o lado */
+  height: 60%vh; /* Ocupa 60% da altura para sobrar espaço pros botões */
+  position: absolute;
+}
+
+.personagem {
+  width: 200px; /* Ajustei o tamanho para caber melhor no vídeo */
+  height: auto;
+  position: absolute;
+  margin-top: -150px;
+  left: 100px;
+}
+
+.direita { 
+  width:90px; 
+  margin-left:130px; 
+  margin-top: 16px; 
+  position: absolute;
+}
+.esquerda {
+  width:90px;
+  margin-left:20px; 
+  margin-top: 16px; 
+  position: absolute;
+}
+.atacar {
+  width:60px;
+  margin-left: 140px;
+  margin-top: 110px; 
+  position: absolute; 
+}
+.pular {
+  width:60px;
+  margin-left: 260px;
+  margin-top: 110px;
+  position: absolute;
+}
+.subirdecher { 
+  width:60px;
+  margin-left: 260px; 
+  margin-top: 10px;
+  position: absolute; 
+}
+.pixelfury{
+  width:400px;
+  height: 260px;
+  margin-top: 190px;
+  position: absolute;
+}
